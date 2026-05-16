@@ -1,0 +1,7 @@
+{
+  "SimpleStorageModule": {
+    "SimpleStorage": {
+      "args": [200]
+    }
+  }
+}

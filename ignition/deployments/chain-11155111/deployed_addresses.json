@@ -1,0 +1,11 @@
+{
+  "BasicNFTModule#BasicNFT": "0x62AF5011541d72F861C69c359d66A592871E8900",
+  "AuctionNFTModule#AuctionNFT": "0xbe39Ee12C1FF43C202049a54884f769Bdfea4d8A",
+  "AuctionUpgradeV2Module#AuctionUpgradeV2": "0x09E71058B10B425cB419A0BBDb1dA596eEA45600",
+  "AuctionProxyModule#AuctionUpgrade": "0x88fE7Ae7ceAF3Aad10fBB52ca5735889Aa0612Bc",
+  "AuctionProxyModule#TransparentUpgradeableProxy": "0xf58Cb76f5f38D075b1489c094A726F58058Eb5A4",
+  "AuctionProxyModule#ProxyAdmin": "0xc03e1A47C7F9F3D9F30e4a290AE1b51c7EB4190C",
+  "AuctionModule#AuctionUpgrade": "0xf58Cb76f5f38D075b1489c094A726F58058Eb5A4",
+  "AuctionUpgradeModule#AuctionUpgradeAtProxy": "0xf58Cb76f5f38D075b1489c094A726F58058Eb5A4",
+  "AuctionUpgradeModule#AuctionUpgradeV2": "0xf58Cb76f5f38D075b1489c094A726F58058Eb5A4"
+}
